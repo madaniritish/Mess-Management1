@@ -9,6 +9,9 @@ const authRoutes = require("./routes/auth");
 const qrRoutes = require("./routes/qr");
 const attendanceRoutes = require("./routes/attendance");
 const userRoutes = require("./routes/users");
+const menuRoutes = require("./routes/menu");
+const announcementRoutes = require("./routes/announcements");
+const feedbackRoutes = require("./routes/feedback");
 
 const app = express();
 
@@ -27,6 +30,9 @@ app.use("/api/auth", authRoutes);
 app.use("/api/qr", qrRoutes);
 app.use("/api/attendance", attendanceRoutes);
 app.use("/api/users", userRoutes);
+app.use("/api/menu", menuRoutes);
+app.use("/api/announcements", announcementRoutes);
+app.use("/api/feedback", feedbackRoutes);
 
 // Health check
 app.get("/health", (req, res) => {
